@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "simshot": {
+      "args": [
+        "mcp"
+      ],
+      "command": "simshot",
+      "type": "stdio"
+    }
+  }
+}

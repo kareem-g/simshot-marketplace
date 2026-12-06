@@ -1,0 +1,22 @@
+{
+  "author": {
+    "name": "kareem-g",
+    "url": "https://github.com/kareem-g"
+  },
+  "description": "iPhone, iPad and iPhone Duo simulators on Ubuntu, driven over MCP. Snapshot, tap, type, scroll, screenshot, fold/unfold — built for App Store screenshots.",
+  "homepage": "https://github.com/kareem-g/SimShot",
+  "keywords": [
+    "ios",
+    "simulator",
+    "screenshots",
+    "app-store",
+    "mcp",
+    "iphone",
+    "ipad",
+    "duo"
+  ],
+  "license": "Apache-2.0",
+  "name": "simshot",
+  "repository": "https://github.com/kareem-g/SimShot",
+  "version": "0.2.0"
+}
